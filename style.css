@@ -1,0 +1,94 @@
+h1 {font-family:"Playfair Display", serif;
+  		font-size: 55px;
+  		font-weight: 400;
+  		font-style: normal;}
+
+h2 {font-family:"Playfair Display", serif;
+  		font-size: 40px;
+  		font-weight: 400;
+  		font-style: normal;}
+
+h3 {font-family:"Playfair Display", serif;
+      font-size: 30px;
+      font-weight: 400;
+      font-style: normal;}
+
+#intro {background-color: #C1DAD6;}
+
+#discover{background-color: #C1DAD6;}
+
+#checklist{background-color:#C1DAD6;}
+
+#discover {text-align: center;}
+
+body {background-color: #F8F2E7}
+
+
+.nav-pills .nav-link {background-color: #5F9EA0;}
+
+#checklist {
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+}
+
+#checklist .row {
+  width: 100%;
+}
+
+#checklist .col-md-6 {
+  text-align: left;
+}
+
+
+#discover {
+  min-height: 200px;
+  display: flex;
+  align-items: center;
+}
+
+.btn-primary {
+  background-color: #014D4E;
+  border-color: #014D4E;
+}
+
+.btn-primary:hover {
+  background-color: #C1DAD6;
+  border-color: #C1DAD6;
+}
+
+
+
+
+/* Destination navigation */
+#discover .nav-link {
+    color: #014D4E;
+    background-color: transparent;
+    border-radius: 30px;
+    padding: 10px 22px;
+    border: none;
+}
+
+/* Selected navigation button */
+#discover .nav-link.active {
+    background-color: #014D4E;
+    color: white;
+}
+
+/* Hover effect */
+#discover .nav-link:hover {
+    background-color: whitesmoke;
+    color: #014D4E;
+}
+
+#intro {
+  padding: 0 40px;
+}
+
+#intro img {
+  max-width: 300px;
+}
+
+#checklist {
+  padding: 0 50px;
+}

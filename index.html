@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="YOUR DESCRIPTION HERE">
+    <meta name="author" content="YOUR NAME HERE">
+    <title>Elsewhere Travel Website </title>
+
+   <!-- Bootstrap v5.3.8 -->
+   <!-- LOAD BOOTSTRAP CSS - DO NOT DELETE -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+   <!-- END LOADING BOOTSTRAP CSS -->
+    
+   <!-- Custom styles - add your own CSS to this stylesheet -->
+    <link href="style.css" rel="stylesheet">
+
+    <!-- Google font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Londrina+Shadow&family=Notable&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+
+    <!--
+    AI Use Disclosure:
+    Tool(s): ChatGPT (free version)
+    Purpose: Helped with navigation code and options, and suggested layout options.
+    Human Role: I selected which suggestions to use, modified the layout, and verified responsiveness manually.
+    -->
+  </head>
+  <body>
+  
+<div class="container-fluid" id="intro">
+    <header class="row align-items-center">
+  <!-- Logo --> 
+  <div class="col-md-3">
+    <img src="images/elsewhere.png"
+    alt="Elsewhere Logo"
+    class="img-fluid">
+  </div>
+
+  <!-- Navigation --> 
+  <div class="col-md-9" id="topnav">
+    <ul class="nav justify-content-center">
+  <li class="nav-item">
+    <a class="nav-link active" aria-current="page" href="#coastal">Discover</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="#checklist">Our Perspective</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="#closing">Book Your Trip</a>
+  </li>
+</ul>
+  </div>
+</header>
+</div>
+
+
+<div class="container">
+   <div class="row align-items-center">
+
+    <!-- Text column -->
+  <div class="col-md-6">
+    <h1>I'd Rather be Elsewhere.</h1>
+    <p>For the curious at heart</p>
+    <p>Skip the usual. Find the tucked-away towns, quiet coastlines, and unexpected corners that make you feel like you've discovered something all your own.</p>
+    <a href="#discover" class="btn btn-primary btn-lg">
+  Explore hidden gems
+</a>
+
+  </div>
+
+<!-- Image column -->
+  <div class="col-md-6">
+    <img src="images/bannerpic.jpg"
+    alt="Bird's Eye View Beach"
+    class="img-fluid">
+  </div>
+</div>
+</div>
+
+
+<!-- Nav list for places -->
+
+<div class="container-fluid" id="discover">
+  <div class="col-md-6">
+    <h2>Little Places. Big Experiences.</h2>
+   <ul class="nav nav-pills gap-4 justify-content-center">
+
+ <li class="nav-item">
+        <button class="nav-link active" data-filter="all">
+          All Places
+        </button>
+      </li>
+
+      <li class="nav-item">
+        <button class="nav-link" data-filter="coastal">
+          Coastal Escapes
+        </button>
+      </li>
+
+      <li class="nav-item">
+        <button class="nav-link" data-filter="nature">
+          Into Nature
+        </button>
+      </li>
+
+      <li class="nav-item">
+        <button class="nav-link" data-filter="culture">
+          Culture & Charm
+        </button>
+      </li>
+
+    </ul>
+  </div>
+</div>
+
+<!-- 1st row Coastal escapes -->
+<div class="container" id="coastal">
+  <div class="row">
+  <!-- 1st card -->
+  <div class="col-md-4 place-card-item" data-category="coastal">
+    <div class="card" style="width: 22rem;">
+    <img src="images/marchiquita.jpg" class="card-img-top" alt="Puerto Rico Beach">
+    <div class="card-body">
+    <p class="card-text"><strong>Mar Chiquita Beach, Puerto Rico</strong></p>
+    <p>Mar Chiquita is a scenic, half‑moon‑shaped natural pool on Puerto Rico’s north coast in Manatí. Turquoise waters, food trucks and local vendors, and a beautiful beach you can't miss!</p>
+        </div>
+    </div>
+  </div>
+    <!-- 2nd card -->
+    <div class="col-md-4 place-card-item" data-category="coastal">
+    <div class="card" style="width: 22rem;">
+    <img src="images/benagilcave.jpg" class="card-img-top" alt="Benagil Sea Cave">
+    <div class="card-body">
+    <p class="card-text"><strong>Benagil Sea Cave, Portugal</strong></p>
+    <p>Even though this natural cave is only accessible by water, it's worth the trip. Its partially collapsed ceiling lets in a natural ray of light that illuminates the secluded sandy beach inside.</p>
+    </div>
+  </div>
+  </div>
+    <!-- 3rd card -->
+   <div class="col-md-4 place-card-item" data-category="coastal">
+    <div class="card" style="width: 22rem;">
+    <img src="images/drytortugas.jpg" class="card-img-top" alt="Dry Tortugas Beach">
+    <div class="card-body">
+    <p class="card-text"><strong>Dry Tortugas, Florida</strong></p>
+    <p>This National Park in the westernmost part of Florida Keys consists of 7 small islands and is accessible only by boat or seaplane. Known for Fort Jefferson, crystal-clear waters, and abundant marine life.</p>
+    </div>
+  </div>
+  </div> 
+</div>
+<!--2nd row for coastal -->
+<div class="row">
+  <div class="col-md-4 place-card-item" data-category="coastal">
+    <div class="card" style="width: 22rem;">
+    <img src="images/navagio.jpg" class="card-img-top" alt="Navagio Beach">
+    <div class="card-body">
+    <p class="card-text"><strong>Navagio Beach, Greece</strong></p>
+    <p>Known as Shipwreck Beach—is this world‑famous cove on Zakynthos, Greece, is known for its turquoise waters, towering limestone cliffs, and the rusted MV Panagiotis shipwreck that washed ashore in 1980. </p>
+    </div>
+    </div>
+  </div>
+    <!-- 2nd card -->
+    <div class="col-md-4 place-card-item" data-category="coastal">
+    <div class="card" style="width: 22rem;">
+    <img src="images/kauapea.jpg" class="card-img-top" alt="Kauapea Beach">
+    <div class="card-body">
+    <p class="card-text"><strong>Kauapea Beach, Hawaii</strong></p>
+    <p>Often called “Secret Beach” -- is a secluded, scenic stretch on Kauai’s north shore known for its golden sand and dramatic cliffs. A favorite of the locals because no public roads leads to it. </p>
+    </div>
+    </div>
+  </div>
+    <!-- 3rd card -->
+   <div class="col-md-4 place-card-item" data-category="coastal">
+    <div class="card" style="width: 22rem;">
+    <img src="images/baia.jpg" class="card-img-top" alt="Baia do Sancho">
+    <div class="card-body">
+    <p class="card-text"><strong>Baia do Sancho, Brazil</strong></p>
+    <p>Ranked as one of the most beautiful beaches in the world! It's practically untouched and visitors have to climb down a ladder and go through a tunnel to access it.</p>
+    </div>
+</div>
+</div>
+</div>
+</div>
+
+<!-- 1st row Into Nature -->
+<div class="container" id="intonature">
+  <div class="row">
+  <!-- 1st card -->
+  <div class="col-md-4 place-card-item" data-category="nature">
+    <div class="card" style="width: 22rem;">
+    <img src="images/blackcanyon.jpg" class="card-img-top" alt="Black Canyon of Gunnison National Park">
+    <div class="card-body">
+    <p class="card-text"><strong>Black Canyon of Gunnison National Park, Colorado</strong></p>
+    <p>This park is known for the deep canyon carved by the Gunnison River. It offers breathtaking views from overlooks, hikes, or taking a kayaking trip down the river. Black Canyon offers a scenic, beautiful escape into nature!</p>
+    </div>
+    </div>
+  </div>
+    <!-- 2nd card -->
+    <div class="col-md-4 place-card-item" data-category="nature">
+    <div class="card" style="width: 22rem;">
+    <img src="images/blyderiver.jpg" class="card-img-top" alt="Blyde River Canyon">
+    <div class="card-body">
+    <p class="card-text"><strong>Blyde River Canyon, South Africa</strong></p>
+    <p>This Nature Reserve has one of the world's largest canyons and offers amazing views of landscapes, dramatic cliffs, and jaw-dropping sunsets. The canyon also has rich biodiversity making it a great place for nature viewing and exploring!</p>
+    </div>
+  </div>
+  </div>
+    <!-- 3rd card -->
+   <div class="col-md-4 place-card-item" data-category="nature">
+    <div class="card" style="width: 22rem;">
+    <img src="images/rajaislands.jpg" class="card-img-top" alt="Raja Ampat Islands">
+    <div class="card-body">
+    <p class="card-text"><strong>Raja Ampat Islands, Indonesia</strong></p>
+    <p>Raja Ampat is an archipelago of over 1,500 islands in Indonesia. These islands have limestone cliffs, hidden lagoons, and beautiful white-sand beaches. Go from exploring the underwater world by snorkeling, to taking breathtaking hikes!</p>
+    </div>
+  </div>
+  </div> 
+</div>
+<!--2nd row for Into Nature -->
+<div class="row">
+  <div class="col-md-4 place-card-item" data-category="nature">
+    <div class="card" style="width: 22rem;">
+    <img src="images/redbeach.jpg" class="card-img-top" alt="Panjin Red Beach">
+    <div class="card-body">
+    <p class="card-text"><strong>Panjin Red Beach, China</strong></p>
+    <p>This incredible natural phenomenon is part of the largest wetland and reed marsh in the world. Each autumn Panjin turns a bright crimson color. Walking along the boardwalks taking in the vivid hues is definitely an unforgettable experience!</p>
+    </div>
+    </div>
+  </div>
+    <!-- 2nd card -->
+    <div class="col-md-4 place-card-item" data-category="nature">
+    <div class="card" style="width: 22rem;">
+    <img src="images/zealandcaves.jpg" class="card-img-top" alt="Waitomo Caves">
+    <div class="card-body">
+    <p class="card-text"><strong>Waitomo Caves, New Zealand</strong></p>
+    <p>At the Waitomo Caves, thousands of glowworms dangle by their silken threads from the cave ceilings. A distinctive bluish-green hue — illuminating the subterranean roofs like a starry night sky. Travel through this underground world or quietly float beneath the glowworms in rope-led boats!</p>
+    </div>
+    </div>
+  </div>
+    <!-- 3rd card -->
+   <div class="col-md-4 place-card-item" data-category="nature">
+    <div class="card" style="width: 22rem;">
+    <img src="images/austrailia.jpg" class="card-img-top" alt="Karijini National Park">
+    <div class="card-body">
+    <p class="card-text"><strong> Weano Gorge, Karijini National Park, Australia</strong></p>
+    <p>Formed over the course of billions of years, the rugged canyon lies right at the center of the immense park. Hiking through these red rocks will lead you to its natural swimming pool, Handrail Pool!</p>
+    </div>
+</div>
+</div>
+</div>
+</div>
+
+<!-- 1st row Culture & Charm -->
+<div class="container" id="culture">
+  <div class="row">
+  <!-- 1st card -->
+  <div class="col-md-4 place-card-item" data-category="culture">
+    <div class="card" style="width: 22rem;">
+    <img src="images/mosaic.jpg" class="card-img-top" alt="Samarkand, Uzbekistan Mosques">
+    <div class="card-body">
+    <p class="card-text"><strong>Samarkand, Uzbekistan</strong></p>
+    <p>One of the oldest continuously-inhabited cities in Central Asia is famed for its fabulous blue-tiled mosques and mausoleums. Conquered and ruled by everyone from Alexander the Great and Genghis Khan to the muslims, Turks and Soviets, the city is a must for art and history lovers!</p>
+        </div>
+    </div>
+  </div>
+    <!-- 2nd card -->
+    <div class="col-md-4 place-card-item" data-category="culture">
+    <div class="card" style="width: 22rem;">
+    <img src="images/matera.jpg" class="card-img-top" alt="Matera Italy ">
+    <div class="card-body">
+    <p class="card-text"><strong>Matera, Italy</strong></p>
+    <p>People have lived in Matera for at least 9,000 years, making it one of the oldest continuously inhabited settlements on Earth. What used to be a labyrinth of caves is now boutique hotels, restaurants, and art spaces!</p>
+    </div>
+  </div>
+  </div>
+    <!-- 3rd card -->
+   <div class="col-md-4 place-card-item" data-category="culture">
+    <div class="card" style="width: 22rem;">
+    <img src="images/bosnia.jpg" class="card-img-top" alt="Mostar, Bosnia">
+    <div class="card-body">
+    <p class="card-text"><strong>Mostar, Bosnia</strong></p>
+    <p> The Stari Most bridge was built by the Ottomans in 1566 and destroyed during the Bosnian War in 1993, and rebuilt using the same white limestone and traditional techniques and reopened in 2004. Mostar is its most iconic destination and delivers a mix of history, beauty, and cultural complexity that stays with you long after you leave!</p>
+    </div>
+  </div>
+  </div> 
+</div>
+<!--2nd row for Culture & Charm -->
+<div class="row">
+  <div class="col-md-4 place-card-item" data-category="culture">
+    <div class="card" style="width: 22rem;">
+    <img src="images/spain.jpg" class="card-img-top" alt="Albarracín, Spain">
+    <div class="card-body">
+    <p class="card-text"><strong>Albarracín, Spain</strong></p>
+    <p>Albarracín is one of Spain’s most beautiful medieval towns, known for its dramatic cliffside setting, ancient walls, and remarkably preserved architecture. It offers a mix of Islamic, medieval, and early modern heritage, making it a standout destination for history lovers, hikers, and anyone seeking a fairytale-like village experience!</p>
+    </div>
+    </div>
+  </div>
+    <!-- 2nd card -->
+    <div class="col-md-4 place-card-item" data-category="culture">
+    <div class="card" style="width: 22rem;">
+    <img src="images/laos.jpg" class="card-img-top" alt="Wat Xieng Thong, Laos">
+    <div class="card-body">
+    <p class="card-text"><strong>Wat Xieng Thong, Laos</strong></p>
+    <p>Known as the "The Temple of the Golden City," celebrated as the most beautiful and architecturally significant wat in the country. This is a spot where you can rest and meditate, and search for Nirvana, but even if you’re just visiting you won’t regret seeing its beauty in person.</p>
+    </div>
+    </div>
+  </div>
+    <!-- 3rd card -->
+   <div class="col-md-4 place-card-item" data-category="culture">
+    <div class="card" style="width: 22rem;">
+    <img src="images/japan.jpg" class="card-img-top" alt="Kanazawa, Japan">
+    <div class="card-body">
+    <p class="card-text"><strong>Kanazawa, Japan</strong></p>
+    <p>Kanazawa is a city steeped in history and culture, offering you a glimpse into Japan's past with its well-preserved architecture. One of the city's most alluring spectacles is the Kenrokuen Garden, celebrated as one of Japan's most beautiful gardens.</p>
+    </div>
+</div>
+</div>
+</div>
+</div>
+
+
+
+<!-- travel like guest not checklist section --> 
+<div class="container-fluid" id="checklist">
+  <div class="col-md-6">
+    <div class="row justify-content-end align-items-center">
+    <h2 class="mb-4"> Travel like a guest, not a checklist.</h2>
+    <p> We believe the most meaningful trips go beyond the typical tourist attractions. They’re about discovering hidden gems, stumbling upon unexpected adventures, and connecting with the people and places that make each destination special. Elsewhere inspires you to travel with intention, embrace the unexpected, and make a positive impact wherever you go. </p>
+  </div>
+  </div>
+
+  <div class="col-md-6">
+      <img src="images/newmap.png" alt="Map Graphic"
+      class="img-fluid">
+  </div>
+</div>
+
+<div class="container" id="closing">
+  <div class="row align-items-center">
+  <div class="col-md-6">
+    <h2 class="mb-3"> Book Your Trip Today!</h2>
+    <h3>A Little Planning Before you Go:</h3>
+    <ul>
+      <li>Choose a destination</li>
+      <li>Plan Travel Excursions</li>
+      <li>Find a place to stay</li>
+      <li>Support local businesses</li>
+      <li>Leave room for spontaneity</li>
+    </ul>
+  </div>
+
+  <div class="col-md-6"> 
+    <h3>Ready to go Elsewhere?</h3>
+    <a href="https://www.booking.com"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="btn btn-primary btn-lg">
+      Book Your Trip
+    </a>
+  </div>
+</div>
+</div>
+
+<!-- LOAD BOOTSTRAP JAVASCRIPT - DO NOT DELETE -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<!-- END LOADING BOOTSTRAP JAVASCRIPT -->
+
+<!-- chat given stuff --> 
+
+<script>
+const buttons = document.querySelectorAll("[data-filter]");
+const cards = document.querySelectorAll(".place-card-item");
+
+buttons.forEach(button => {
+
+  button.addEventListener("click", function() {
+
+    // Get selected category
+    const category = this.dataset.filter;
+
+    // Remove active class from all buttons
+    buttons.forEach(btn => {
+      btn.classList.remove("active");
+    });
+
+    // Highlight clicked button
+    this.classList.add("active");
+
+    // Filter destination cards
+    cards.forEach(card => {
+
+      if (category === "all") {
+        card.hidden = false;
+      }
+
+      else if (card.dataset.category === category) {
+        card.hidden = false;
+      }
+
+      else {
+        card.hidden = true;
+      }
+
+    });
+
+  });
+
+});
+</script>
+
+  </body>
+</html>
